@@ -1,16 +1,14 @@
-## Hi there 👋
+# Alex Cortes
 
-<!--
-**alexscortes/alexscortes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product designer and founder of [Squad22](https://squad22.com.br), a design studio.
+Design since 2009, UX since 2015.
 
-Here are some ideas to get you started:
+- I build systems, not screens: design systems, site kits and the code behind them.
+- I ship without waiting: from briefing to a live site on Cloudflare Pages.
+- I connect design to revenue.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured
+- **[squad-sites](https://github.com/alexscortes/squad-sites)**: 8 site templates and a build kit that turns a client briefing into a published website.
+
+### Contact
+[alexcortesdesign.com](https://alexcortesdesign.com) · hello@alexcortesdesign.com
